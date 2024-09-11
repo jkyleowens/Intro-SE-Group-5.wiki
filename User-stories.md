@@ -1,11 +1,11 @@
 # User Stories for Customers:
 
-## User Story ID: C01
+### User Story ID: C01
 Title: Account Creation
 Details:
 As a user, I want to create an account so that I can access personalized features and track my orders.
 
-## User Story ID: C02
+### User Story ID: C02
 Title: User Login
 Details:
 As a user, I want to log in to my account using my email and password so that I can view my order history and manage my account details.
