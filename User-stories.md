@@ -2,6 +2,7 @@
 
 ### User Story ID: C01
 Title: Account Creation
+
 Details:
 As a user, I want to create an account so that I can access personalized features and track my orders.
 
