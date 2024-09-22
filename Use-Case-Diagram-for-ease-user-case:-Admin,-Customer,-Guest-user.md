@@ -6,7 +6,7 @@
 
 # Use Case Diagram for Admin
 
-
+![](Use Cases/Use case Diagram.png)
 
 
 
