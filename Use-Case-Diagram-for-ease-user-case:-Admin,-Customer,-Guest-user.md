@@ -6,7 +6,7 @@
 
 
 # Use Case Diagram for Admin
-[![](https://github.com/jkyleowens/Intro-SE-Group-5/blob/main/Use%20Cases/Use%20case%20Diagram.png)](https://github.com/jkyleowens/Intro-SE-Group-5/blob/main/Diagrams/Use%20Case%20Diagrams/Use%20case%20diag%20for%20admin.drawio.png)
+Diagrams/Use Case Diagrams/Use case diag for admin.drawio.png
 
 
 # Use Case Diagram for Guest
