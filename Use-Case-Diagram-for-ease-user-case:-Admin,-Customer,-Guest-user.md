@@ -11,3 +11,6 @@
 
 # Use Case Diagram for Guest
 ![Untitled Diagram drawio (1)](https://github.com/user-attachments/assets/62f7b4d9-42f2-4a96-b25c-857dc8f11c06)
+
+# Use Case Diagram for Seller
+!(https://github.com/jkyleowens/Intro-SE-Group-5/blob/04d8f7a0a57d7c225f2af1df19051e8a1347cc81/Diagrams/Use%20Case%20Diagrams/Use%20Case%20Diagram_%20Guest%203.drawio.png)
