@@ -6,7 +6,7 @@
 
 
 # Use Case Diagram for Admin
-Diagrams/Use Case Diagrams/Use case diag for admin.drawio.png
+[Diagrams/Use Case Diagrams/Use case diag for admin.drawio.png](https://github.com/jkyleowens/Intro-SE-Group-5/blob/e23b6e1a2b8ae062da22ce725c8612b55cc1f386/Diagrams/Use%20Case%20Diagrams/Use%20case%20diag%20for%20admin.drawio.png)
 
 
 # Use Case Diagram for Guest
