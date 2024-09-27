@@ -1,0 +1,24 @@
+## Use Case 1: Admin Refunds Placed Order
+### Precondition: User is logged in as an admin.
+1. The user selects "Manage Orders" from the navigation bar.
+2. The user selects the search bar and enters a valid order ID.
+3. The user selects the desired order from the search results.
+4. The user selects "Issue Refund" on the order's page.
+6. The system will reverse the charge.
+7. The user selects "Cancel Order" on the order's page.
+8. The system will update the inventory quantity of ordered items and delete the order.
+### Postcondition: The order has been deleted from the log and the charge has been reversed.
+
+## Use Case 2: Customer Orders a Book
+### Precondition: User is logged in as a customer with shipping and payment saved.
+1. The user selects "Catalog" from the navigation bar.
+2. The user selects the search bar and enters a title, ISBN, or author.
+3. The system displays all items matching the search.
+4. The user selects an item from the listings.
+5. The user enters a quantity to purchase and selects "Place Order".
+6. The system displays saved shipping/payment info and ask for confirmation.
+7. The user selects "Confirm Order" at the bottom of the page.
+8. The system charges the saved card and creates an order.
+### Postcondition: A pending order for the item is stored in the database.
+### Exceptions
+If there is an error with payment at 7, the order is not created and the user is prompted to enter valid payment.
