@@ -21,7 +21,7 @@
 8. The system charges the saved card and creates an order.
 ### Postcondition: A pending order for the item is stored in the database.
 ### Exceptions
-If there is an error with payment at 7, the order is not created and the user is prompted to enter valid payment.
+If there is an error with payment at 8, the order is not created and the user is prompted to enter valid payment.
 
 ## Use Case 3: Admin Adds a Listing
 ### Precondition: User is logged in as an admin.
@@ -47,3 +47,16 @@ If there is an error with payment at 7, the order is not created and the user is
 ### Postcondition: The user account is created and logged in.
 ### Exceptions
 If the user enters invalid information in either 3 or 7, the system will throw an error.
+
+## Use Case 5: Guest Purchases a Book
+1. The user selects "Catalog" on the navigation bar.
+2. The user enters a title, author, or ISBN in the search bar and selects "Search".
+3. The system displays any books matching the search term.
+4. The user selects the desired book.
+5. The system displays a page with the book's information.
+6. The user enters a quantity to purchase and selects "Place Order".
+7. The user enters their payment information and address and selects "Confirm Order".
+8. The system charges the provided card and creates the order.
+### Postcondition: A pending order for the item is created in the database.
+### Exceptions
+If the user enters invalid payment information at 7, the order is not placed and the user is prompted to enter valid payment.
