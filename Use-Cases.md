@@ -34,3 +34,16 @@ If there is an error with payment at 7, the order is not created and the user is
 7. The user enters a description for the book and selects "Update Listing".
 8. The system updates the listing with the new description.
 ### Postcondition: A new listing is created with all entered details.
+
+## Use Case 4: Customer Creates an Account
+1. The user selects "Register" in the navigation bar.
+2. The system displays the registration page.
+3. The user enters an email address, name, and password and selects "Create Account".
+4. The system creates a new user with the entered details.
+5. The user selects "Log In" from the navigation bar.
+6. The system displays the log in page.
+7. The user enters an email address and password and selects "Log In".
+8. The system logs the user in and redirects to the home page.
+### Postcondition: The user account is created and logged in.
+### Exceptions
+If the user enters invalid information in either 3 or 7, the system will throw an error.
