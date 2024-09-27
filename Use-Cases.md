@@ -16,9 +16,21 @@
 3. The system displays all items matching the search.
 4. The user selects an item from the listings.
 5. The user enters a quantity to purchase and selects "Place Order".
-6. The system displays saved shipping/payment info and ask for confirmation.
+6. The system displays saved shipping/payment info and asks for confirmation.
 7. The user selects "Confirm Order" at the bottom of the page.
 8. The system charges the saved card and creates an order.
 ### Postcondition: A pending order for the item is stored in the database.
 ### Exceptions
 If there is an error with payment at 7, the order is not created and the user is prompted to enter valid payment.
+
+## Use Case 3: Admin Adds a Listing
+### Precondition: User is logged in as an admin.
+1. The user selects "Manage Books" from the navigation bar.
+2. The user selects "Add a New Book".
+3. The user enters the title, ISBN, author, price, and quantity stored.
+4. The user selects "Confirm New Book".
+5. The system creates a new item listing for the book.
+6. The user selects "Edit Details".
+7. The user enters a description for the book and selects "Update Listing".
+8. The system updates the listing with the new description.
+### Postcondition: A new listing is created with all entered details.
