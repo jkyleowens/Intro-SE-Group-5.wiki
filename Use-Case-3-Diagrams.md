@@ -3,3 +3,6 @@
 
 # UML Activity Diagram
 ![Diagrams/Use Case 3/Use Case 3 UML Activity Diagram.drawio.png](https://github.com/jkyleowens/Intro-SE-Group-5/blob/8cd747a04f4af9e8e3a27167df5a65f7b796072c/Diagrams/Use%20Case%203/Use%20Case%203%20UML%20Activity%20Diagram.drawio.png)
+
+# UML State Diagram
+![Diagrams/Use Case 3/Use Case 3 UML State Diagram.drawio.png]
