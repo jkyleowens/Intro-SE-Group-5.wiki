@@ -4,7 +4,7 @@
 
 # Activity Diagram
 
-![](https://github.com/jkyleowens/Intro-SE-Group-5/blob/46b28f5108ffd6eb2fed7b7e5de8befc587bca3e/Diagrams/Use%20case_4/State%20diagram.drawio.png)
+![](https://github.com/jkyleowens/Intro-SE-Group-5/blob/6aba0e3b339160dc90269611be9d3e4a8ad7ff3c/Diagrams/Use%20case_4/Activity.drawio%20(1).png)
 
 # State diagram
 
