@@ -15,4 +15,4 @@
 # Use Case Diagram for Seller
 ![Diagrams/Use Case Diagrams/Use Case Diagram_ Guest 3.drawio.png](https://github.com/jkyleowens/Intro-SE-Group-5/blob/04d8f7a0a57d7c225f2af1df19051e8a1347cc81/Diagrams/Use%20Case%20Diagrams/Use%20Case%20Diagram_%20Guest%203.drawio.png)
 
-![Diagrams/Use Case Diagrams/UseCaseDiagram(Seller).drawio]
+![Diagrams/Use Case Diagrams/UseCaseDiagram(Seller).drawio](https://github.com/jkyleowens/Intro-SE-Group-5/blob/c84f06166f3efe561f2fe2fae4cb2ff1cb91db8a/Diagrams/Use%20Case%20Diagrams/UseCaseDiagram(Seller).drawio)
