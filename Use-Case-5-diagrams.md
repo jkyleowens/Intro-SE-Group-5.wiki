@@ -13,3 +13,4 @@ Activity Diagram
 
 
 State Diagram
+![State Diagram drawio (1)](https://github.com/user-attachments/assets/bb148d22-d8fe-4a70-a339-8a5c2b9b7e6a)
