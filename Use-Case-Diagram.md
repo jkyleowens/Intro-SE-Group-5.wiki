@@ -13,6 +13,4 @@
 ![Untitled Diagram drawio (1)](https://github.com/user-attachments/assets/62f7b4d9-42f2-4a96-b25c-857dc8f11c06)
 
 # Use Case Diagram for Seller
-![Diagrams/Use Case Diagrams/Use Case Diagram_ Guest 3.drawio.png](https://github.com/jkyleowens/Intro-SE-Group-5/blob/04d8f7a0a57d7c225f2af1df19051e8a1347cc81/Diagrams/Use%20Case%20Diagrams/Use%20Case%20Diagram_%20Guest%203.drawio.png)
-
-![Diagrams/Use Case Diagrams/SellerUseCaseDiagram.drawio.png]
+![Diagrams/Use Case Diagrams/SellerUseCaseDiagram.drawio.png](https://github.com/jkyleowens/Intro-SE-Group-5/blob/8aa39636b86d96df03c695b2c77e363f48c949df/Diagrams/Use%20Case%20Diagrams/SellerUseCaseDiagram.drawio.png)
