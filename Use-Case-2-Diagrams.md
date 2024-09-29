@@ -7,3 +7,4 @@
 
 
 ## State Diagram
+![State Diagram drawio](https://github.com/user-attachments/assets/0252adb4-b924-47c3-bf2e-9b85ba8a0e34)
