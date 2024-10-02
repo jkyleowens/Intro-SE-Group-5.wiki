@@ -1,1 +1,1 @@
-![](https://github.com/jkyleowens/Intro-SE-Group-5/blob/0e323a7121bd5d55f2afdd108d285ff4ff548ca5/Diagrams/Use%20case_4/Component%20diag.drawio.png)
+![](https://github.com/jkyleowens/Intro-SE-Group-5/blob/372064d5d0bfa7f38a96a93f157ad6ba76f01096/Diagrams/updated_Component%20diag.drawio.png)
