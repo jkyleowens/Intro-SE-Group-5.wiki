@@ -6,6 +6,7 @@ This is the wiki for the development progress and notes about the BookNest web a
 Packages:
 * ejs
 * express.js
-* better-sqlite3
+* sqlite3
+* stripe
 
 
